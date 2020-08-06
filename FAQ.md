@@ -27,4 +27,4 @@ scripts.inv["pre_gems_bag_1"] = "otworz <biernik_gems_bag_1>"
 scripts.inv["post_gems_bag_1"] = "zamknij <biernik_gems_bag_1>"
 
 scripts.inv["pre_other_bag_1"] = "otworz <biernik_other_bag_1>"
-scripts.inv["post_other_bag_1"] = "zamknij <biernik_other_bag_1>"```
+scripts.inv["post_other_bag_1"] = "zamknij <biernik_other_bag_1>"`
