@@ -2,7 +2,8 @@
 
 Poniżej przykład konfiguracji dla założonego plecaka.
 
-```scripts.inv["other_bag_1"] = "plecak"
+```
+scripts.inv["other_bag_1"] = "plecak"
 scripts.inv["money_bag_1"] = "plecak"
 scripts.inv["gems_bag_1"] = "plecak"
 scripts.inv["food_bag_1"] = "plecak"
@@ -27,4 +28,5 @@ scripts.inv["pre_gems_bag_1"] = "otworz <biernik_gems_bag_1>"
 scripts.inv["post_gems_bag_1"] = "zamknij <biernik_gems_bag_1>"
 
 scripts.inv["pre_other_bag_1"] = "otworz <biernik_other_bag_1>"
-scripts.inv["post_other_bag_1"] = "zamknij <biernik_other_bag_1>"`
+scripts.inv["post_other_bag_1"] = "zamknij <biernik_other_bag_1>"
+```
