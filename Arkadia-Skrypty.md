@@ -1,0 +1,1 @@
+Instrukcja do skryptów dostępna: https://github.com/tjurczyk/arkadia/blob/master/README.md
