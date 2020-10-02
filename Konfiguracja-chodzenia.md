@@ -8,3 +8,6 @@ Oprócz kierunków standardowych
 * - góra
 / - dół
 ```
+# Alternatywna konfiguracja (bez użycia numeryka)
+
+-- będzie jak ktoś dostarczy :)
