@@ -1,4 +1,9 @@
-## 1. Nie mogę skonfigurować poprawnie pojemników...
+## 1. Jak skonfigurować poruszanie się?
+
+Jako punkt wyjścia, możemy zaimportować wybraną przez siebie gotową konifigurację:
+https://github.com/tjurczyk/arkadia/wiki/Konfiguracja-chodzenia
+
+## 2. Nie mogę skonfigurować poprawnie pojemników...
 
 Poniżej przykład konfiguracji dla założonego plecaka.
 
