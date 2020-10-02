@@ -1,0 +1,10 @@
+# Klawiatura numeryczna
+
+https://www.dropbox.com/s/rqwsunai2hvlkqr/numpad_keys.xml?dl=1
+
+Oprócz kierunków standardowych
+```
+0 - pierwsze przejście specjalne
+* - góra
+/ - dół
+```
