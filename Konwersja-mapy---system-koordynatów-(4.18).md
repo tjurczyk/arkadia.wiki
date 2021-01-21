@@ -9,7 +9,8 @@ Należy kolejno wykonać komendy:
 Zobaczymy listę konwertowanych stref.
 
 Jeżeli chcemy podejrzeć mapę lokacji (zwłaszcza tam gdzie są błędy) to możemy użyć komendy:
-```/lua amap.area_verifier:read_area("Baccala", true)```
+```/lua amap.area_verifier:read_area("Baccala", true)
+```
 Oczywiście zamieniamy *Bacalla* na nazwę strefy, która nas interesuje.
 
 Warto ustawić sobie szerokie okno i wysoką ilość kolumn przed zawijaniem.
