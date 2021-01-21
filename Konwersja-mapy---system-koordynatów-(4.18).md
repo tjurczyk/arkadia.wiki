@@ -19,3 +19,6 @@ Jeżeli chcemy podejrzeć mapę lokacji (zwłaszcza tam gdzie są błędy) to mo
 Oczywiście zamieniamy *Bacalla* na nazwę strefy, która nas interesuje.
 
 Warto ustawić sobie szerokie okno i wysoką ilość kolumn przed zawijaniem.
+
+Żeby "naprawić" lokacje, należy je w pierwszej kolejności dodać jeżeli ich nie ma na mapie, jeżeli są to będąc na lokacji należy użyć komendy:
+```/lua amap:set_room_hash()```
