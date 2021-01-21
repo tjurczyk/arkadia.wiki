@@ -3,13 +3,15 @@ W związku z tym konieczna jest aktualizacja mapy lub w przypadku jeżeli nie ch
 
 Należy kolejno wykonać komendy:
 
-```/lua lfs.mkdir(getMudletHomeDir() .. "/tmp")
+```
+/lua lfs.mkdir(getMudletHomeDir() .. "/tmp")
 /lua amap.area_verifier:convert_map()
 ```
 Zobaczymy listę konwertowanych stref.
 
 Jeżeli chcemy podejrzeć mapę lokacji (zwłaszcza tam gdzie są błędy) to możemy użyć komendy:
-```/lua amap.area_verifier:read_area("Baccala", true)
+```
+/lua amap.area_verifier:read_area("Baccala", true)
 ```
 Oczywiście zamieniamy *Bacalla* na nazwę strefy, która nas interesuje.
 
