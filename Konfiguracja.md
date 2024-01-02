@@ -3,6 +3,9 @@
 System konfiguracji dziala na nastepujacych zasadach
 Konfiguracja trzymana jest w pliku o rozszerzeniu json. Jest to prosty i czytelny format, ktory umozliwia edycje konfiguracji rowniez w samym pliku.
 Konfiguracje mozna edytowac zarowno podczas samej gry jak i "offline" w pliku. Edytujac podczas gry jest mozliwosc na automatyczne przeladowanie odpowiednich modulow.
+
+Polecanym sposobem edycji konfiguracji jest użycie pluginu https://github.com/Delwing/arkadia-cfg-editor.
+
 Aby zaczac korzystac z nowego systemu konfiguracji nalezy albo (1) stworzyc nowy, startowy konfig i go zedytowac, badz (2) skorzystac z migracji.
 
 # 2. Zmienne konfiguracyjne
